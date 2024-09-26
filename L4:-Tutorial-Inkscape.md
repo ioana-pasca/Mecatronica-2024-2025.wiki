@@ -1,0 +1,1 @@
+Prácticando en Inkscape
