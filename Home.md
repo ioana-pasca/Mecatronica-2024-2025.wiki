@@ -1,5 +1,13 @@
-En esta wiki estaré llevando el seguimiento de las clases
+Soy Ioana y esta es la wiki donde estaré llevando el seguimiento de las clases!
 
-Probando a escribir en la **wiki**
+Como se sugiere en la práctica de laboratorio 2 empezaré presentandome.
 
-![](https://github.com/ioana-pasca/Mecatronica-2024-2025/blob/main/Logo-urjc.png)
+Actualmente me encuentro en mi cuarto año de carrera de Ingeniería De Robótica Software (con vistas a "quinto"), antes de la carrera no he hecho nada especial fuera de la ESO y Bachillerato.
+
+Obviamente me interesa la robótica y la programación, a parte también me interesa el desarrollo de las inteligencias artificiales y la cyberseguridad.
+
+Este es mi gato Draco
+
+![draco_gordo](https://github.com/user-attachments/assets/a50b7969-bea5-47fc-8d8f-b24064d8be00)
+
+![draco panza arriba](https://github.com/user-attachments/assets/db4851fe-33e6-4e3c-ab46-21ce2ea1fb55)
