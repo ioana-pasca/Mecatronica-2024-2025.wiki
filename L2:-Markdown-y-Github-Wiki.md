@@ -1,0 +1,3 @@
+Durante la clase, aprendimos cómo usar Markdown para documentar proyectos y crear contenido en la Wiki de GitHub. Creamos un repositorio personal y otro de grupo, ambos con su respectiva Wiki. Exploramos cómo usar encabezados, listas, insertar imágenes, y resaltar texto. Finalmente, creamos y editamos una página de Wiki para empezar a documentar nuestro trabajo en GitHub. ¡Todo lo necesario para mantener nuestras prácticas bien organizadas!
+
+En relación a esto, hoy me dediqué a crear [mi propio repositorio en GitHub](https://github.com/ioana-pasca/mecatronica-TEST) y empecé a documentar las primeras prácticas. Esto incluye familiarizarme con el formato de Markdown y asegurarme de que las páginas se vean claras y bien organizadas en la Wiki.
