@@ -5,3 +5,7 @@ Probando el dibujo vectorial en Inkscape!!
 Este es el dibujo que realicé en clase:
 
 ![dibujo](https://github.com/user-attachments/assets/ee7269bb-9081-4221-8f9e-a6faf4b9bdd9)
+
+Y [este fichero](https://openclipart.org/detail/349677/tiger-family) es el que he usado para moficarlo:
+
+![tigerfamily](https://github.com/user-attachments/assets/ed5d85a7-f2c9-4893-88f6-5645eefd2fad)
