@@ -22,8 +22,16 @@ En esta sesión, el objetivo principal fue profundizar en el uso de Inkscape par
 
 ## Reto 6:
 
-![margarita](https://github.com/user-attachments/assets/806b9555-6c53-4779-931d-21772c232a3c)
+![margarita](https://github.com/user-attachments/assets/27fd73bf-5564-4366-bbb7-e1a840b9465c)
 
 ## Reto 7:
 
+![objetos_curvas](https://github.com/user-attachments/assets/a1f6ec55-3c9d-412b-99a9-65de2836f6bf)
 
+## Reto 8:
+
+![noche_estrellada](https://github.com/user-attachments/assets/6f5efd5b-5d83-45f1-b43c-a0cac8abdc87)
+
+## Reto 9:
+
+![teselacion](https://github.com/user-attachments/assets/9451eac0-eaa5-449b-806d-e6a9548dc93f)
