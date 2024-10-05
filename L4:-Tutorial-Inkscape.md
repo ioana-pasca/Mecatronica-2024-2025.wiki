@@ -14,5 +14,7 @@ En esta sesión, el objetivo principal fue profundizar en el uso de Inkscape par
 
 ## Reto 4:
 
-![cadena_eslabon_redondeados_sin_relleno](https://github.com/user-attachments/assets/b4a99326-43a4-43a4-b510-f89e7e62570a)
+![circulos_variantes](https://github.com/user-attachments/assets/8d08c1bc-b37e-4c9d-a435-c833b4543af0)
+
+
 
