@@ -16,5 +16,14 @@ En esta sesión, el objetivo principal fue profundizar en el uso de Inkscape par
 
 ![circulos_variantes](https://github.com/user-attachments/assets/8d08c1bc-b37e-4c9d-a435-c833b4543af0)
 
+## Reto 5:
+
+![mosaico](https://github.com/user-attachments/assets/5db71ae2-d5de-481f-b2b8-056762e3715c)
+
+## Reto 6:
+
+![margarita](https://github.com/user-attachments/assets/806b9555-6c53-4779-931d-21772c232a3c)
+
+## Reto 7:
 
 
