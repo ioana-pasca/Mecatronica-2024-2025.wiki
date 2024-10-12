@@ -8,6 +8,10 @@ Obviamente me interesa la robótica y la programación, a parte también me inte
 
 Este es mi gato Draco
 
-![draco_gordo](https://github.com/user-attachments/assets/a50b7969-bea5-47fc-8d8f-b24064d8be00)
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/a50b7969-bea5-47fc-8d8f-b24064d8be00" alt="draco_gordo" width="1000">
+</p>
 
-![draco panza arriba](https://github.com/user-attachments/assets/db4851fe-33e6-4e3c-ab46-21ce2ea1fb55)
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/db4851fe-33e6-4e3c-ab46-21ce2ea1fb55" alt="draco_panza_arriba" width="500">
+</p>
