@@ -15,4 +15,6 @@ Reto 3:
 
 Reto 4:
 
+![Captura desde 2024-10-14 14-30-53](https://github.com/user-attachments/assets/bcaf4c25-f09d-444c-9b07-9d905662a26c)
+![Captura desde 2024-10-14 14-30-20](https://github.com/user-attachments/assets/4dad3a35-aa5c-4da5-bf05-80cd40aeb47c)
 
