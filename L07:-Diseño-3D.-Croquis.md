@@ -23,3 +23,9 @@ Reto 5:
 ![Captura desde 2024-10-14 14-37-48](https://github.com/user-attachments/assets/b7b87925-1a9b-4530-b654-e8735bc6e47e)
 ![Captura desde 2024-10-14 14-39-44](https://github.com/user-attachments/assets/15aaac26-40b4-4f37-a004-69135575f0cc)
 
+Reto 6:
+
+![image](https://github.com/user-attachments/assets/2c591e55-64dd-4b01-8178-476e23b05316)
+![image](https://github.com/user-attachments/assets/9539d291-77d4-4e79-81f9-78985cc08dac)
+![image](https://github.com/user-attachments/assets/31066063-cdd1-474e-be47-c2904608bd65)
+![image](https://github.com/user-attachments/assets/fb6dd99c-822f-47c3-8337-4850a4c2cd9a)
