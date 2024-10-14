@@ -1,1 +1,1 @@
-https://github.com/myTeachingURJC/Mecatronica/wiki/L10:-Garras-mec%C3%A1nicas
+En esta clase, se aborda el diseño de garras mecánicas en FreeCAD, incluyendo el modelado de piezas para construir una garra articulada. Se explica cómo aplicar restricciones para ensamblar correctamente las partes móviles y el uso de croquis 3D para las piezas de la garra. También se proponen ejercicios de modelado y ensamblaje para practicar estas técnicas, ayudando a consolidar el conocimiento en diseño de mecanismos.
