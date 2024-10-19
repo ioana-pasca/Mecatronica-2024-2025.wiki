@@ -6,3 +6,8 @@ En esta clase saqué una foto del libro que se fue pasando por clase de ejemplos
 
 Reto 1:
 
+![Freecad-Mechanical-EX-015](https://github.com/user-attachments/assets/8333f90d-0422-43b6-b8e6-8131907ac473)
+
+Reto 2:
+
+![Freecad-Mechanical-EX-011](https://github.com/user-attachments/assets/bc5af435-126e-499e-b177-4b882f7edd25)
