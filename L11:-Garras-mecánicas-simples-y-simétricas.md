@@ -1,0 +1,1 @@
+https://github.com/myTeachingURJC/Mecatronica/wiki/L11:-Garras-mec%C3%A1nicas-simples-y-sim%C3%A9tricas
