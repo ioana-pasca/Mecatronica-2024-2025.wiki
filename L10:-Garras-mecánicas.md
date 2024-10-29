@@ -11,3 +11,7 @@
 ![6_modelo_dedo_indece](https://github.com/user-attachments/assets/5cb4a7e8-d41b-4f7c-83d9-e7300bd7d66a)
 
 ![7_modelo_alambrico](https://github.com/user-attachments/assets/90d6d374-7fb7-41e3-bb92-40fa53324011)
+
+![8_pinza_inferior](https://github.com/user-attachments/assets/0137547f-ec08-47bf-83df-2ab95684f5d2)
+
+![9_pinza_1 pinza](https://github.com/user-attachments/assets/adaa304a-30c8-4dfe-bab5-441997741b29)
