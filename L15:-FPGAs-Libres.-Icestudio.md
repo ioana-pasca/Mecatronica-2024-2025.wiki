@@ -1,0 +1,1 @@
+En esta [clase](https://github.com/myTeachingURJC/Mecatronica/wiki/L15:-FPGAs-Libres.-Icestudio), se introducen las FPGAs libres y el uso de Icestudio para diseñar proyectos basados en lógica programable. Aprendimos a usar Icestudio para crear circuitos básicos, configurar bloques lógicos, y sintetizar diseños para programar una FPGA. 
